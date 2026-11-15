@@ -40,6 +40,7 @@ Soy estudiante de último curso de Ingeniería Informática en la Universidad de
 - GitHub Foundations — DataCamp · Formación preparatoria. [verificar certificado](/certificados/GitHub-Foundations.pdf)
 - Data Fundamentals - IBM SkillsBuild [verificar certificado](https://www.credly.com/badges/3289d890-e3e3-433e-9d8e-85e32058f2cb/public_url)
 - Data Analysis and Insights - IBM SkillsBuild [verificar certificado](https://www.credly.com/badges/a8804ed3-6454-4756-8008-5f2527f52ed8/public_url)
+- Introducción al análisis de datos de Microsoft - Microsoft Learn [verificar certificado](https://learn.microsoft.com/api/achievements/share/es-es/LuisPerez-8971/DHTL5XDJ?sharingId=A37419E4C58EF9B0)
 ---
 
 ## 🌍 Idiomas
