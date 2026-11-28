@@ -32,6 +32,7 @@ Soy estudiante de último curso de Ingeniería Informática en la Universidad de
 | [Dermallorente](https://github.com/JJ/Dermallorente) | Proyecto de la parte de prácticas de Infraestructura Virtual (curso 2026-27). Desarrollo de una aplicación para personas con dermatitis, psoriasis... para que puedan ver las condiciones climáticas de Granada para poder salir en las mejores condiciones climáticas que no le afecten en negativo. | Go |
 | [F1-Analysis](https://github.com/LuisPV05/F1-Analysis) | Proyecto sobre el análisis de carreras de F1 | Pyhton |
 | [Predictive-Maintenance](https://github.com/LuisPV05/Predictive-Maintenance) | Proyecto personal de ciencia de datos aplicada a mantenimiento predictivo para talleres y flotas. Predicción de la vida útil restante (RUL) de motores sobre el dataset NASA C-MAPSS, con feature engineering por motor, validación sin fuga de datos (GroupKFold), LightGBM (RMSE 17.4) y dashboard en Excel con alertas y KPIs para el jefe de taller. | Python · pandas · scikit-learn · LightGBM · Excel (openpyxl) · FastAPI · GitHub Actions |
+| [Music-Patern-Analysis](https://github.com/LuisPV05/Music-Patern-Analysis) | Proyecto personal de ciencia de datos sobre el Spotify Tracks Dataset (114.000 canciones, 114 géneros). EDA, limpieza reproducible, análisis por género, clustering K-Means (k=8) con PCA y predicción de popularidad con Random Forest (R² = 0,19 en validación cruzada). Flujo completo con issues, ramas, PRs y release v1.0.0. | Python · pandas · scikit-learn · seaborn · scipy · Kaggle API |
 
 ---
 
