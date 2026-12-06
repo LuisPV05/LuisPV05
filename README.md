@@ -136,13 +136,8 @@ Me muevo entre la programación, la infraestructura y los sistemas, y cada vez m
 
 ---
 
-## 📈 Actividad
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/58a6ff/LuisPV05" alt="Gráfico de contribuciones de GitHub de Luis" width="100%" />
-
-</div>
+📈 Actividad
+<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuisPV05&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&radius=8&custom_title=Actividad%20de%20contribuciones" alt="Gráfico de actividad de GitHub de Luis" width="100%" /> </div>
 
 ---
 
