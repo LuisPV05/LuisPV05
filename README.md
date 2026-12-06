@@ -137,7 +137,11 @@ Me muevo entre la programación, la infraestructura y los sistemas, y cada vez m
 ---
 
 📈 Actividad
-<div align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=LuisPV05&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&area_color=1f6feb&hide_border=true&radius=8&custom_title=Actividad%20de%20contribuciones" alt="Gráfico de actividad de GitHub de Luis" width="100%" /> </div>
+<div align="center">
+
+<a href="https://github.com/LuisPV05?tab=followers"><img src="https://img.shields.io/github/followers/LuisPV05?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117&color=1f6feb&label=Seguidores" alt="Seguidores en GitHub" /></a>
+
+</div>
 
 ---
 
